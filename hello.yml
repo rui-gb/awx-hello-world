@@ -1,0 +1,9 @@
+---
+- name: Hello from AWX
+  hosts: all
+  gather_facts: false
+
+  tasks:
+    - name: Print test message
+      ansible.builtin.debug:
+        msg: "Hello from AWX on {{ inventory_hostname }}"
